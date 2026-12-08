@@ -588,10 +588,11 @@
 
     .pol {
         position: absolute;
-        width: clamp(124px, 25vw, 178px);
+        width: clamp(148px, 25vw, 178px);
         aspect-ratio: 560/690;
         perspective: 700px;
         z-index: 2;
+        container-type: inline-size;
     }
 
     .pol1 {
@@ -809,6 +810,51 @@
 
         .body {
             padding: 18px 18px 20px;
+        }
+
+        .t1 {
+            font-size: clamp(1.75rem, 8vw, 2.3rem);
+        }
+
+        .t2 {
+            min-height: 4.5em;
+            font-size: clamp(.95rem, 4vw, 1.05rem);
+            line-height: 1.35;
+        }
+
+        .t3 {
+            font-size: .82rem;
+        }
+
+        .contact-content {
+            grid-template-columns: 88px minmax(0, 1fr);
+            gap: 16px;
+            align-items: center;
+        }
+
+        .contact-content > div:first-child {
+            grid-row: span 2;
+        }
+
+        .contact-content > div:first-child img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .contact-content > div:nth-child(n + 2) {
+            min-width: 0;
+            text-align: right;
+        }
+
+        .contact-content a {
+            overflow-wrap: anywhere;
+        }
+
+        .back p {
+            font-size: 68rem;
+            font-size: clamp(.65rem, 10px, .75rem);
+            line-height: 1.5;
         }
     }
 
