@@ -8,17 +8,17 @@ Estruturei em pequenas 5 seções: **Hero**, **About me**, **Tech stack**, **Rio
 
 ## Por que construir um portfólio?
 
-Me questionei sobre isso por um tempo e cheguei em **2 conclusões**:
+Me questionei sobre isso por um tempo e cheguei em *2 conclusões*:
 
-- Um alcance mais amigável e centralizado para futuros clientes, recrutadores e curiosos que dificilmente vai abrir seu github.
+- Um alcance mais amigável e centralizado para futuros clientes, recrutadores e curiosos que dificilmente vão abrir seu github.
 - Algo que eu me identificasse mais visualmente e reunisse de maneira simplificada um pouco de quem sou eu. 
-
 
 ## Tecnologias utilizadas
 
-- HTML
-- CSS
-- JAVASCRIPT 
+- **HTML**
+- **CSS**
+- **JAVASCRIPT**
+- **CLAUDE**
 
 ## Limitações e aprendizados
 
