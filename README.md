@@ -1,6 +1,10 @@
-## Portsfolio
+<h1 align="center">Portsfolio</h1>
 
 Projeto de portfólio pessoal feito com *auxílio de assistente de IA e LLM*, visando reunir informações sobre tecnologias que utilizo, meu foco profissional e meu lado pessoal também, tanto no estilo da página, quanto contando de maneira indireta um pouco dos meus gostos!
+
+<div align="center">
+  <img src="public/examplePrint.png" height=800 width=800 > 
+</div>
 
 ## Estrutura 
 
